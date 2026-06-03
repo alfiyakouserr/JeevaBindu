@@ -1,0 +1,30 @@
+{
+  "en": {
+    "donate": "To donate: register, complete health check, search active requests, and tap I'M COMING.",
+    "benefit": "Blood donation saves up to 3 lives, stimulates new blood cells, and supports community health.",
+    "myth": "Myth: Donation is painful. Fact: It's a quick pinch and you become a lifesaver!",
+    "camp": "Check Nearby Blood Camps in Settings or ask your local hospital for schedules.",
+    "group": "O- is universal donor; AB+ is universal recipient. Use Blood Compatibility in Settings.",
+    "interval": "Men can donate every 90 days; women every 120 days (as per standard guidelines).",
+    "food": "Eat iron-rich food and drink water before donating. Rest 10-15 minutes after donation.",
+    "weight": "Minimum weight is 45 kg for safe donation.",
+    "fever": "Do not donate if you have fever, cold, or active infection.",
+    "help": "For emergencies use SOS. For donors use Search Donors. For questions, keep chatting!"
+  },
+  "kn": {
+    "donate": "ದಾನ ಮಾಡಲು: ನೋಂದಣಿ, ಆರೋಗ್ಯ ಪರೀಕ್ಷೆ, ಸಕ್ರಿಯ ವಿನಂತಿಗಳನ್ನು ಹುಡುಕಿ, ನಾನು ಬರುತ್ತೇನೆ ಒತ್ತಿ.",
+    "benefit": "ರಕ್ತ ದಾನ ಮೂರು ಜೀವಗಳನ್ನು ಉಳಿಸಬಹುದು.",
+    "myth": "ದಂಭ: ನೋವಾಗುತ್ತದೆ. ಸತ್ಯ: ಚುಚ್ಚು ಮಾತ್ರ, ನೀವು ಹೀರೋ!",
+    "camp": "ಹತ್ತಿರದ ರಕ್ತ ಶಿಬಿರಗಳನ್ನು ಸೆಟ್ಟಿಂಗ್‌ನಲ್ಲಿ ನೋಡಿ.",
+    "group": "O- ಸಾರ್ವತ್ರಿಕ ದಾನಿ; AB+ ಸಾರ್ವತ್ರಿಕ ಸ್ವೀಕರಿಸುವವರು.",
+    "help": "ತುರ್ತು SOS. ದಾನಿಗಳಿಗೆ ಹುಡುಕಿ."
+  },
+  "hi": {
+    "donate": "दान करने के लिए: पंजीकरण, स्वास्थ्य जांच, सक्रिय अनुरोध खोजें, मैं आ रहा हूँ दबाएं।",
+    "benefit": "रक्त दान तीन जीवन बचा सकता है।",
+    "myth": "मिथक: दर्द होता है। सच: छोटा सा चुभन, आप नायक बनते हैं!",
+    "camp": "सेटिंग में निकट रक्त शिविर देखें।",
+    "group": "O- सार्वभौमिक दाता; AB+ सार्वभौमिक प्राप्तकर्ता।",
+    "help": "आपात में SOS। दाताओं के लिए खोजें।"
+  }
+}
